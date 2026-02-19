@@ -1,0 +1,7 @@
+{
+  "display": 1,
+  "command": "m1ddc display {display} set input {input}",
+  "0x0f": "DP-1: Omen 4090",
+  "0x11": "HDMI 1: Mac Mini",
+  "0x12": "HDMI 2: Mint 3060"
+}
